@@ -1,5 +1,7 @@
 # Paperback Flask API
 
+**English** · [Deutsch](README.de.md)
+
 Newspaper issue and subscription management API built with Flask and Flask-RESTX.
 
 The project source is in the [`Assignment1`](./Assignment1) folder.
